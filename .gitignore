@@ -1,0 +1,15 @@
+# Logs
+*.log
+
+# Local shortcut artifacts
+*.lnk
+
+# OS noise
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor scratch
+.vscode/
+.idea/
+*.swp
